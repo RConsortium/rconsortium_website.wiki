@@ -1,6 +1,32 @@
-## Using R and this Site on Difference OS
+# Tips for Running the Site
 
-### Mac 
+## renv
+
+From inside the console of RStudio
+
+```text
+ renv::restore()
+- The library is already synchronized with the lockfile.
+> 
+```
+
+If packages need updating, you will see something like this:
+
+```text
+> renv::restore()
+The following package(s) will be updated:
+
+# CRAN -----------------------------------------------------------------------
+- lattice   [0.22-6 -> 0.22-5]
+- MASS      [7.3-60.2 -> 7.3-60.0.1]
+- Matrix    [1.7-0 -> 1.6-5]
+
+Do you want to proceed? [Y/n]: 
+```
+
+If the build fails, you may need to install libraries on your computer.
+
+## Mac 
 
 you may need some of the tools here:
 
