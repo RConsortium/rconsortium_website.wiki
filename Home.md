@@ -31,3 +31,6 @@ If the build fails, you may need to install libraries on your computer.
 you may need some of the tools here:
 
 https://mac.r-project.org/tools/
+
+To install tidyverse, I needed to install the gfortran package on the site above.
+I also installed Xcode command line tools.  I'm not sure of the exact requirements as I installed both and then the build for Matrix worked.
