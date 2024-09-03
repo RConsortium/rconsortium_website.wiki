@@ -34,3 +34,18 @@ https://mac.r-project.org/tools/
 
 To install tidyverse, I needed to install the gfortran package on the site above.
 I also installed Xcode command line tools.  I'm not sure of the exact requirements as I installed both and then the build for Matrix worked.
+
+## Windows
+
+Follow this YouTube tutorial https://www.youtube.com/watch?v=VEvw43iF6rY for installing R, RTools, & RStudio
+
+R: https://cran.r-project.org/bin/windows/base/
+
+RTools: https://cran.r-project.org/bin/windows/Rtools/
+
+RStudio: https://posit.co/download/rstudio-desktop/
+
+Main tips:
+- Create an R directory and change location of all installs to that folder
+- Uncheck read only property of R folder, "future installations of packages happen in this folder only"
+
