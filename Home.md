@@ -53,7 +53,7 @@ As of September 4, 2024, the default install directories appear to work on Windo
 - Create an R directory and change location of all installs to that folder, follow how the youtube tutorial renamed the paths
 - Uncheck read only property of R folder, "future installations of packages happen in this folder only"
 
-#### Installing all project libraries with lockfile in R studio
+### Installing all project libraries with lockfile in R studio
 Open your project
 
 ![image](https://github.com/user-attachments/assets/2d5795ab-1806-40f9-8a61-50f45c962b48)
