@@ -45,7 +45,11 @@ RTools: https://cran.r-project.org/bin/windows/Rtools/
 
 RStudio: https://posit.co/download/rstudio-desktop/
 
-Main tips:
+### Option 1: Default install diectories
+
+As of September 4, 2024, the default install directories appear to work on Windows 11.
+
+### Option 2: Install in a Single R Directory
 - Create an R directory and change location of all installs to that folder, follow how the youtube tutorial renamed the paths
 - Uncheck read only property of R folder, "future installations of packages happen in this folder only"
 
