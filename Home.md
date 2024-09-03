@@ -49,3 +49,14 @@ Main tips:
 - Create an R directory and change location of all installs to that folder
 - Uncheck read only property of R folder, "future installations of packages happen in this folder only"
 
+### Installing all project libraries with lockfile in R studio
+Open your project
+
+![image](https://github.com/user-attachments/assets/2d5795ab-1806-40f9-8a61-50f45c962b48)
+
+![image](https://github.com/user-attachments/assets/1d124dc3-e6f8-4239-8103-cfa3bf7998de)
+
+Click **renv** and then **Restore Library...**
+
+![image](https://github.com/user-attachments/assets/786b1867-4261-417f-80b6-dfa1aa3d6434)
+
