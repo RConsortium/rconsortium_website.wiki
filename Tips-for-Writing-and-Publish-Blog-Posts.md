@@ -1,6 +1,6 @@
 ## alt text for image accessibility
 
-`![](elephant.png){fig-alt="Alt text"}](https://quarto.org)`
+`![](elephant.png){fig-alt="Alt text"}`
 
 <https://quarto.org/docs/authoring/markdown-basics.html#links-images>
 
