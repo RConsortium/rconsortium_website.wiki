@@ -41,3 +41,50 @@ date: "09/23/2024"
 ## alias to old wordpress blog
 
 The yaml can also contain `aliases` that redirect to the path of the old WordPress blog.  This will help with posts that were published published in 2024 or earlier.
+
+## Adding Categories
+
+* Add categories under author in the header information.
+* Use this format: categories: [R/Medicine 2025, Clinical Research]
+
+Example:
+
+`---`
+`title: "Identifying Measles Immunity Gaps in the US: A Comprehensive Analysis by Iko Musa"`
+`unpublished: true`
+`description: "Explore Iko Musa's student competition-winning analysis on US measles immunity gaps using R tools at R/Medicine 2025!"`
+`author: "R Consortium"`
+`categories: [R/Medicine 2025, Epidemiology]`
+`image: "thumbnail-iko-musa-student-competition-winner.png"`
+`image-alt: "Identifying Measles Immunity Gaps in the US: A Comprehensive Analysis by Iko Musa"`
+`date: "06/19/2025"`
+`---`
+
+## Categories
+* R/Medicine 2025
+* R/Medicine 2024
+* AI
+* Software Development
+* Insurance/Risk
+* Finance
+* Pharma → industry/business-focused posts
+* Clinical Research → academic/methodological content
+* Healthcare → broader, including systems, policy, public health
+* Epidemiology
+* Environment
+* GeoMapping
+* LGBTQ+
+* Women in Tech
+* ISC
+* Working Groups
+* Top Level Projects
+* Submissions → This is specific to the effort to use R to submit research to the FDA
+* RUGs
+* Announcements
+* Events
+* Members
+* Asia
+* Africa
+* EU
+* South America
+* North America
