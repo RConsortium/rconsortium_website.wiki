@@ -49,16 +49,20 @@ The yaml can also contain `aliases` that redirect to the path of the old WordPre
 
 Example:
 
-`---`
-`title: "Identifying Measles Immunity Gaps in the US: A Comprehensive Analysis by Iko Musa"`
-`unpublished: true`
-`description: "Explore Iko Musa's student competition-winning analysis on US measles immunity gaps using R tools at R/Medicine 2025!"`
-`author: "R Consortium"`
-`categories: [R/Medicine 2025, Epidemiology]`
-`image: "thumbnail-iko-musa-student-competition-winner.png"`
-`image-alt: "Identifying Measles Immunity Gaps in the US: A Comprehensive Analysis by Iko Musa"`
-`date: "06/19/2025"`
-`---`
+```yaml
+---
+---
+title: "Identifying Measles Immunity Gaps in the US: A Comprehensive Analysis by Iko Musa"
+unpublished: true
+description: "Explore Iko Musa's student competition-winning analysis on US measles immunity gaps using R tools at R/Medicine 2025!"
+author: "R Consortium"
+categories: [R/Medicine 2025, Epidemiology]
+image: "thumbnail-iko-musa-student-competition-winner.png"
+image-alt: "Identifying Measles Immunity Gaps in the US: A Comprehensive Analysis by Iko Musa"
+date: "06/19/2025"
+---
+```
+
 
 ## Categories
 * R/Medicine 2025
