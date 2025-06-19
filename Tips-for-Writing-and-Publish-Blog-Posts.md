@@ -51,7 +51,6 @@ Example:
 
 ```yaml
 ---
----
 title: "Identifying Measles Immunity Gaps in the US: A Comprehensive Analysis by Iko Musa"
 unpublished: true
 description: "Explore Iko Musa's student competition-winning analysis on US measles immunity gaps using R tools at R/Medicine 2025!"
