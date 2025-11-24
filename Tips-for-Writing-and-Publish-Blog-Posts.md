@@ -64,30 +64,30 @@ date: "06/19/2025"
 
 
 ## Categories
-* R/Medicine 2025
-* R/Medicine 2024
-* AI
-* Software Development
-* Insurance/Risk
-* Finance
-* Pharma → industry/business-focused posts
-* Clinical Research → academic/methodological content
-* Healthcare → broader, including systems, policy, public health
-* Epidemiology
-* Environment
-* GeoMapping
-* LGBTQ+
-* Women in Tech
-* ISC
-* Working Groups
-* Top Level Projects
-* Submissions → This is specific to the effort to use R to submit research to the FDA
-* RUGs
-* Announcements
-* Events
-* Members
-* Asia
-* Africa
-* EU
-* South America
-* North America
+* r/medicine 2025
+* r/medicine 2024
+* ai
+* software development
+* insurance/risk
+* finance
+* pharma → industry/business-focused posts
+* clinical research → academic/methodological content
+* healthcare → broader, including systems, policy, public health
+* epidemiology
+* environment
+* geomapping
+* lgbtq+
+* women in tech
+* isc
+* working groups
+* top level projects
+* submissions → this is specific to the effort to use r to submit research to the fda
+* rugs
+* announcements
+* events
+* members
+* asia
+* africa
+* eu
+* south america
+* north america
