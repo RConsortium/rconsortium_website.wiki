@@ -67,6 +67,8 @@ date: "06/19/2025"
 * r/medicine 2026
 * r/medicine 2025
 * r/medicine 2024
+* r+ai 2025
+* risk 2026
 * ai
 * software development
 * insurance/risk
