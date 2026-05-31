@@ -92,5 +92,6 @@ date: "06/19/2025"
 * asia
 * africa
 * eu
+* middle east
 * south america
 * north america
