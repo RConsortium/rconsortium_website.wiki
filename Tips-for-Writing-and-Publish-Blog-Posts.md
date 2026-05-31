@@ -64,6 +64,7 @@ date: "06/19/2025"
 
 
 ## Categories
+* r/medicine 2026
 * r/medicine 2025
 * r/medicine 2024
 * ai
