@@ -95,3 +95,4 @@ date: "06/19/2025"
 * middle east
 * south america
 * north america
+* supply chain
